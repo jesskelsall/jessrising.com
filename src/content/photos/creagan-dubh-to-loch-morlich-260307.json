@@ -1,0 +1,30 @@
+{
+  "title": "Creagan Dubh to Loch Morlich",
+  "meta": {
+    "location": "Cairngorm Reindeer Herd",
+    "tags": [
+      "Landscape",
+      "Loch",
+      "Snow"
+    ],
+    "trip": null
+  },
+  "exif": {
+    "camera": {
+      "name": "Sony ɑ7R V",
+      "lens": "Sony FE 24-70mm F2.8 GM II",
+      "settings": {
+        "exposureBias": 0,
+        "exposureTime": 0.0015625,
+        "focalLength": 32,
+        "fStop": 4,
+        "ISO": 100
+      }
+    },
+    "date": "2026-03-07T11:34:22.000+00:00",
+    "dimensions": {
+      "height": 5925,
+      "width": 8887
+    }
+  }
+}

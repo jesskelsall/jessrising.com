@@ -1,0 +1,28 @@
+{
+  "title": "Glacée and Beret Spar",
+  "meta": {
+    "location": "Cairngorm Reindeer Herd",
+    "tags": [
+      "Reindeer"
+    ],
+    "trip": null
+  },
+  "exif": {
+    "camera": {
+      "name": "Sony ɑ7R V",
+      "lens": "Sony FE 100-400mm GM",
+      "settings": {
+        "exposureBias": 0,
+        "exposureTime": 0.0015625,
+        "focalLength": 265,
+        "fStop": 5.6,
+        "ISO": 160
+      }
+    },
+    "date": "2026-03-07T12:01:30.000+00:00",
+    "dimensions": {
+      "height": 4541,
+      "width": 6811
+    }
+  }
+}

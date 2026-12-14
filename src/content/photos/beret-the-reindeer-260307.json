@@ -1,0 +1,28 @@
+{
+  "title": "Beret the Reindeer",
+  "meta": {
+    "location": "Cairngorm Reindeer Herd",
+    "tags": [
+      "Reindeer"
+    ],
+    "trip": null
+  },
+  "exif": {
+    "camera": {
+      "name": "Sony ɑ7R V",
+      "lens": "Sony FE 100-400mm GM",
+      "settings": {
+        "exposureBias": -0.7,
+        "exposureTime": 0.003125,
+        "focalLength": 215,
+        "fStop": 5.6,
+        "ISO": 100
+      }
+    },
+    "date": "2026-03-07T12:32:54.000+00:00",
+    "dimensions": {
+      "height": 6013,
+      "width": 9020
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "River the Reindeer",
+  "meta": {
+    "location": "Cairngorm Reindeer Herd",
+    "tags": [
+      "Reindeer"
+    ],
+    "trip": null
+  },
+  "exif": {
+    "camera": {
+      "name": "Sony ɑ7R V",
+      "lens": "Sony FE 100-400mm GM",
+      "settings": {
+        "exposureBias": 0.3,
+        "exposureTime": 0.002,
+        "focalLength": 291,
+        "fStop": 5.6,
+        "ISO": 160
+      }
+    },
+    "date": "2026-03-07T11:56:49.000+00:00",
+    "dimensions": {
+      "height": 3569,
+      "width": 5354
+    }
+  }
+}
